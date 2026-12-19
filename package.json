@@ -20,7 +20,7 @@
         "eslint-plugin-promise": "7.3.0",
         "eslint-plugin-regexp": "3.3.3",
         "glightbox": "3.3.1",
-        "globals": "17.14.0",
+        "globals": "17.15.0",
         "motion": "14.14.0",
         "prettier": "3.10.1",
         "tippy.js": "6.3.7",
