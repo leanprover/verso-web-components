@@ -5,7 +5,7 @@ version: 'v0.0.3'
 workflows:
     '.github/workflows/lean_action_ci.yml':
         - 'actions/checkout@v7.0.1'
-        - 'leanprover/lean-action@v1.7.1'
+        - 'leanprover/lean-action@v1.8.0'
     '.github/workflows/policy-actionlint.yml':
         - 'actions/checkout@v7.0.1'
         - 'reviewdog/action-actionlint@v1.84.1'
@@ -47,9 +47,9 @@ dependencies:
         commit: 'sha1-949feb2413d6458794dcd2491c4babbbce0c15c1'
         owner_id: 44036562
         repo_id: 189476904
-    'leanprover/lean-action@v1.7.1':
-        ref: 'v1.7.1'
-        commit: 'sha1-ba3fdfe5c4476c925da13bf11a005ddb47e47aee'
+    'leanprover/lean-action@v1.8.0':
+        ref: 'v1.8.0'
+        commit: 'sha1-841eaf6e2f0625d0822542fb7d8c2ebde453927c'
         owner_id: 7233018
         repo_id: 795738301
         uses:
